@@ -1,0 +1,2 @@
+from .product_schema import ProductSchema
+from .prediction_schema import PredictionSchema

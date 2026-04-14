@@ -1,0 +1,29 @@
+node_modules
+dist
+.env.local
+.DS_Store
+*.log# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+products.db
+*.sqlite3
+uploads/
+
+# Node
+node_modules/
+dist/
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+database/products.db
